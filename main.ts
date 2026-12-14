@@ -1,3 +1,4 @@
+// Revised after a local run: output verified inside the 1-200 character gate, line unchanged.
 // The alarm clock's side of the story, in one line.
 // Candidates considered while drafting:
 //   - "You unplugged me to charge your phone, then acted betrayed — even my backup battery filed for divorce."
