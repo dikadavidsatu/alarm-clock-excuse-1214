@@ -1,0 +1,1 @@
+{"description":"One-line excuse from an alarm clock that did ring at 7:00.","license":"MIT","name":"alarm-clock-excuse-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
